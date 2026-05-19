@@ -1,0 +1,56 @@
+
+body {
+  	margin: 0;
+  	line-height: normal;
+}
+
+
+:root {
+  	
+  	/* Common Style Variables */
+  	
+  	/* Color */
+  	--color-white: #fff;
+  	
+  	/* Padding */
+  	--padding-80: 80px;
+  	
+  	/* Font */
+  	--font-funnel-display: Funnel Display;
+  	--font-futura: Futura;
+	--font-futura: Futura;
+  	--font-inter: Inter;
+  	
+  	/* FontSize */
+  	--fs-18: 18px;
+  	
+  	/* WidthHeights */
+  	--width-72: 72px;
+  	
+  	/* Common Style Variables */
+  	
+  	/* Color */
+  	--color-black: #000;
+  	--color-gray: rgba(255, 255, 255, 0.8);
+  	--color-white: #fff;
+  	
+  	/* Padding */
+  	--padding-8: 8px;
+  	
+  	/* Font */
+  	--font-futura: Futura;
+  	--font-inter: Inter;
+  	
+  	/* FontSize */
+  	--fs-14: 14px;
+  	--fs-18: 18px;
+  	--fs-20: 20px;
+  	
+  	/* WidthHeights */
+  	--width-72: 72px;
+  	
+  	
+  	--left-0: 0px;
+  	--top-0: 0px;
+  	
+}
